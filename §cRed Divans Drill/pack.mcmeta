@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "description": "Divan's Drill custom texture (Catharsis)",
+    "min_format": 88,
+    "max_format": 88
+  },
+  "catharsis:pack/v1": {
+    "id": "divans_drill_override",
+    "version": "1.0.0",
+    "dependencies": {
+      "catharsis": ">=1.0.0-beta.23"
+    }
+  }
+}
