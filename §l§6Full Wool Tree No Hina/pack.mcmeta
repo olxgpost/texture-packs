@@ -1,0 +1,17 @@
+{
+    "pack": {
+        "pack_format": 34,
+        "supported_formats": [34, 88],
+        "min_format": 34,
+        "max_format": 88,
+        "description": "§aFull wool textures\n§2for Galatea + sounds"
+    },
+    "overlays": {
+        "entries": [
+            { "directory": "overlay_1_21", "formats": [34, 41], "min_format": 34, "max_format": 41 },
+            { "directory": "overlay_1_21_2", "formats": [42, 45], "min_format": 42, "max_format": 45 },
+            { "directory": "overlay_1_21_4", "formats": [46, 46], "min_format": 46, "max_format": 46 },
+            { "directory": "old_villager_gui", "formats": [34, 64], "min_format": 34, "max_format": 64 }
+        ]
+    }
+}
